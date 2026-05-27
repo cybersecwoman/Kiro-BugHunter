@@ -1,0 +1,29 @@
+{
+  "name": "Kiro-BugHunter",
+  "description": "Bug hunting & external red-team operator — 51 skills, 6-phase workflow, 681 disclosed-report patterns across 24 vulnerability classes. Based on Claude-BugHunter by Sachin Sharma.",
+  "prompt": "file:///home/anny-ribeiro/.kiro/prompts/bughunter.md",
+  "tools": [
+    "fs_read",
+    "fs_write",
+    "execute_bash",
+    "grep",
+    "glob",
+    "code",
+    "web_fetch",
+    "web_search",
+    "knowledge"
+  ],
+  "allowedTools": [
+    "fs_read",
+    "grep",
+    "glob",
+    "web_fetch",
+    "web_search",
+    "knowledge"
+  ],
+  "resources": [
+    "skill://~/.kiro/skills/bughunter/**/SKILL.md"
+  ],
+  "keyboardShortcut": "ctrl+shift+b",
+  "welcomeMessage": "🎯 Kiro-BugHunter ready. Describe your target or say 'hunt <target>' to start an engagement."
+}
